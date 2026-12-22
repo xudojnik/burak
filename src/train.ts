@@ -8,7 +8,7 @@ MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";
 
 // masalani yechimi
 
-function reverseSentence(text) {
+function reverseSentence(text: string): string {
     let words = text.split(" ");
     let reversedWords = words.map((word) => {
         return word.split("").reverse().join("")

@@ -1,4 +1,3 @@
-// Architectural pattern: MVC, DI(Dependency Injection), MVP
+import dotenv from 'dotenv';
+dotenv.config();
 
-
-// Desigin pattern: Middleware, Decorator
