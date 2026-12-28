@@ -56,3 +56,15 @@ MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";
 // }
 
 // console.log(reverseSentence("we like coding!")); //return "ew ekil !gnidoc";
+
+
+/*  Project Standards:
+  -Logging standards
+  -Naming standards
+     funcion, method, variable => CAMEL  
+     class => PASCAL                     
+     folder => KEBAB
+     css => SNAKE  
+  - Error handling
+                                    
+*/
