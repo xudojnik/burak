@@ -1,4 +1,31 @@
 /*
+TASK O:
+
+Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
+Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
+
+MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
+
+Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
+Qolganlari nested bo'lib yoki type'lari number emas.
+*/
+
+// masalani yechimi
+function calculateSumOfNumbers(values: unknown[]): number {
+  let total = 0;
+  for (let ell of values) {
+    if (typeof ell === "number") {
+      total += ell;
+    }
+  }
+  return total;
+}
+
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])); // return 45
+
+//console.log("============================================================")
+
+/*
 TASK N:
 
 Shunday function yozing, u string qabul qilsin va string palindrom yani togri oqilganda ham, orqasidan oqilganda ham bir hil oqiladigan soz ekanligini aniqlab boolean qiymat qaytarsin.
@@ -7,12 +34,12 @@ MASALAN: palindromCheck("dad") return true;  palindromCheck("son") return false;
 */
 
 // masalani yechimi
-function palindromCheck(text: string): boolean {
-  const reversedText = text.split("").reverse().join("");
-  return text === reversedText;
-}
+// function palindromCheck(text: string): boolean {
+//   const reversedText = text.split("").reverse().join("");
+//   return text === reversedText;
+// }
 
-console.log(palindromCheck("dad"));
+// console.log(palindromCheck("dad"));
 
 //console.log("============================================================")
 
@@ -58,9 +85,6 @@ MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";
 // console.log(reverseSentence("we like coding!")); //return "ew ekil !gnidoc";
 
 //console.log("============================================================")
-
-
-
 
 /*  Project Standards:
   -Logging standards
