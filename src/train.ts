@@ -57,6 +57,10 @@ MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";
 
 // console.log(reverseSentence("we like coding!")); //return "ew ekil !gnidoc";
 
+//console.log("============================================================")
+
+
+
 
 /*  Project Standards:
   -Logging standards
@@ -67,4 +71,11 @@ MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";
      css => SNAKE  
   - Error handling
                                     
+*/
+
+/*
+Traditinal Api
+Rest Api
+GraphQL Api
+...
 */
