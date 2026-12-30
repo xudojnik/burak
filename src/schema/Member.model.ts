@@ -32,7 +32,7 @@ const memberSchema = new Schema(
       required: true,
     },
 
-    memberAdress: {
+    memberAddress: {
       type: String,
     },
 
@@ -45,7 +45,7 @@ const memberSchema = new Schema(
     },
 
     memberPoints: {
-      type: String,
+      type: Number,
       default: 0,
     },
   },

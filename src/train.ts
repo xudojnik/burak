@@ -89,10 +89,10 @@ MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";
 /*  Project Standards:
   -Logging standards
   -Naming standards
-     funcion, method, variable => CAMEL  
-     class => PASCAL                     
-     folder, file => KEBAB
-     css => SNAKE  
+     funcion, method, variable =>   camelCase  
+     class =>                       PascalCase                    
+     folder, file =>                kebab-case
+     css =>                         snake_case 
   - Error handling
                                     
 */
