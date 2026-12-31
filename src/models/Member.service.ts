@@ -5,13 +5,13 @@ import { MemberType } from "../libs/enums/member.enum";
 import * as bcrypt from "bcryptjs";
 
 class MemberService {
-  private readonly memberModul;
+  private readonly memberModel;
   constructor() {
-    this.memberModul = MemberModel;
+    this.memberModel = MemberModel;
   }
 
   public async processSignup(input: MemberInput): Promise<Member> {
-    const exist = await this.memberModul
+    const exist = await this.memberModel
       .findOne({ memberType: MemberType.RESTAURANT })
       .exec();
     console.log("exist:", exist);
@@ -21,7 +21,7 @@ class MemberService {
     input.memberPassword = await bcrypt.hash(input.memberPassword, salt);
 
     try {
-      const result = await this.memberModul.create(input);
+      const result = await this.memberModel.create(input);
       result.memberPassword = "";
       return result;
     } catch (err) {
@@ -30,7 +30,7 @@ class MemberService {
   }
 
   public async processLogin(input: LoginInput): Promise<Member> {
-    const member = await this.memberModul
+    const member = await this.memberModel
       .findOne(
         { memberNick: input.memberNick },
         { memberNick: 1, memberPassword: 1 },
@@ -47,7 +47,7 @@ class MemberService {
       throw new Errors(HttpCode.UNAUTHORIZED, Message.WRONG_PASSWORD);
     }
 
-    return await this.memberModul.findById(member._id).exec();
+    return await this.memberModel.findById(member._id).exec();
   }
 }
 
