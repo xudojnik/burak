@@ -1,4 +1,26 @@
 /*
+TASK Q:
+
+Shunday function yozing, u 2 ta parametrga ega bo'lib
+birinchisi object, ikkinchisi string bo'lsin.
+Agar qabul qilinayotgan ikkinchi string, objectning
+biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+
+MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true;
+Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
+*/
+
+// masalani yechimi
+function hasProperty(obj: object, str: string): boolean {
+  const keys = Object.keys(obj);
+  return keys.includes(str);
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
+
+//console.log("============================================================")
+
+/*
 TASK P:
 
 Parametr sifatida yagona object qabul qiladigan function yozing.
@@ -8,15 +30,15 @@ MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 */
 
 // masalani yechimi
-function objectToArray(obj: any) {
-  const result = [];
-  for (let key in obj) {
-    result.push([key, obj[key]]);
-  }
-  return result;
-}
+// function objectToArray(obj: any) {
+//   const result = [];
+//   for (let key in obj) {
+//     result.push([key, obj[key]]);
+//   }
+//   return result;
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 //console.log("============================================================")
 
@@ -125,7 +147,6 @@ Rest Api
 GraphQL Api
 ...
 */
-
 
 /*
   Traditional FD  => SSR => EJS
